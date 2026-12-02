@@ -1,0 +1,138 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-label="Brocode Hostel Pure Veg Mess and Dining Hall">
+  <defs>
+    <linearGradient id="wallGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f7f3eb" />
+      <stop offset="100%" stop-color="#ebe3d5" />
+    </linearGradient>
+    <linearGradient id="floorGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#dfd5c5" />
+      <stop offset="100%" stop-color="#cfc2ae" />
+    </linearGradient>
+    <linearGradient id="windowGlow" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#e3f2ec" />
+      <stop offset="100%" stop-color="#cde4d9" />
+    </linearGradient>
+    <linearGradient id="steelGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#cfd6d6" />
+      <stop offset="50%" stop-color="#eef2f2" />
+      <stop offset="100%" stop-color="#b9c3c3" />
+    </linearGradient>
+  </defs>
+
+  <!-- Room backdrop -->
+  <rect width="1200" height="530" fill="url(#wallGrad)" />
+  <polygon points="0,530 1200,530 1200,800 0,800" fill="url(#floorGrad)" />
+  <line x1="0" y1="530" x2="1200" y2="530" stroke="#c0b29d" stroke-width="4" />
+
+  <!-- Floor perspective lines -->
+  <g stroke="#c3b49f" stroke-width="2" opacity="0.55">
+    <line x1="200" y1="530" x2="0" y2="780" />
+    <line x1="450" y1="530" x2="310" y2="800" />
+    <line x1="750" y1="530" x2="890" y2="800" />
+    <line x1="1000" y1="530" x2="1200" y2="780" />
+    <line x1="0" y1="620" x2="1200" y2="620" />
+    <line x1="0" y1="710" x2="1200" y2="710" />
+  </g>
+
+  <!-- Large daylight windows -->
+  <g>
+    <rect x="90" y="95" width="280" height="270" rx="10" fill="url(#windowGlow)" stroke="#8c7a65" stroke-width="8" />
+    <line x1="230" y1="95" x2="230" y2="365" stroke="#8c7a65" stroke-width="5" />
+    <line x1="90" y1="230" x2="370" y2="230" stroke="#8c7a65" stroke-width="5" />
+
+    <rect x="430" y="95" width="280" height="270" rx="10" fill="url(#windowGlow)" stroke="#8c7a65" stroke-width="8" />
+    <line x1="570" y1="95" x2="570" y2="365" stroke="#8c7a65" stroke-width="5" />
+    <line x1="430" y1="230" x2="710" y2="230" stroke="#8c7a65" stroke-width="5" />
+  </g>
+
+  <!-- Pure Veg Wall Signboard -->
+  <g transform="translate(805, 115)">
+    <rect width="300" height="125" rx="16" fill="#246a3b" />
+    <rect x="18" y="20" width="28" height="28" rx="5" fill="#ffffff" />
+    <circle cx="32" cy="34" r="8" fill="#2e854b" />
+    <text x="58" y="42" font-family="Plus Jakarta Sans, Arial, sans-serif" font-size="22" font-weight="800" fill="#ffffff">100% PURE VEG</text>
+    <text x="20" y="76" font-family="DM Sans, Arial, sans-serif" font-size="16" fill="#d9f2e1">Hygienic Kitchen &amp; RO Water</text>
+    <text x="20" y="102" font-family="DM Sans, Arial, sans-serif" font-size="15" fill="#bfe8cb">4 Fresh Home-Style Meals Daily</text>
+  </g>
+
+  <!-- Hanging Pendant Lamps -->
+  <g>
+    <line x1="250" y1="0" x2="250" y2="120" stroke="#2d3333" stroke-width="3" />
+    <path d="M210 155 Q250 105 290 155 Z" fill="#d96b27" />
+    <ellipse cx="250" cy="158" rx="34" ry="8" fill="#ffd9a8" opacity="0.8" />
+
+    <line x1="570" y1="0" x2="570" y2="120" stroke="#2d3333" stroke-width="3" />
+    <path d="M530 155 Q570 105 610 155 Z" fill="#d96b27" />
+    <ellipse cx="570" cy="158" rx="34" ry="8" fill="#ffd9a8" opacity="0.8" />
+
+    <line x1="940" y1="0" x2="940" y2="100" stroke="#2d3333" stroke-width="3" />
+    <path d="M905 132 Q940 90 975 132 Z" fill="#246a3b" />
+  </g>
+
+  <!-- Stainless Steel Buffet Counter on Right -->
+  <g transform="translate(755, 365)">
+    <rect x="0" y="38" width="380" height="145" rx="10" fill="url(#steelGrad)" stroke="#8b9696" stroke-width="3" />
+    <rect x="-8" y="28" width="396" height="22" rx="6" fill="#e6ebeb" stroke="#8b9696" stroke-width="2" />
+    <!-- Sneeze guard glass -->
+    <rect x="18" y="-20" width="344" height="48" rx="6" fill="#dff0f2" fill-opacity="0.45" stroke="#8fb3b8" stroke-width="2" />
+    <!-- Steel serving bowls with colorful veg dishes -->
+    <ellipse cx="72" cy="30" rx="34" ry="11" fill="#b3bdbd" />
+    <ellipse cx="72" cy="28" rx="26" ry="7" fill="#d97b24" />
+    <ellipse cx="155" cy="30" rx="34" ry="11" fill="#b3bdbd" />
+    <ellipse cx="155" cy="28" rx="26" ry="7" fill="#3c8a47" />
+    <ellipse cx="238" cy="30" rx="34" ry="11" fill="#b3bdbd" />
+    <ellipse cx="238" cy="28" rx="26" ry="7" fill="#e5b94c" />
+    <ellipse cx="320" cy="30" rx="34" ry="11" fill="#b3bdbd" />
+    <ellipse cx="320" cy="28" rx="26" ry="7" fill="#f5f3ed" />
+    <!-- Counter panel lines -->
+    <line x1="126" y1="58" x2="126" y2="170" stroke="#9aa5a5" stroke-width="2" />
+    <line x1="254" y1="58" x2="254" y2="170" stroke="#9aa5a5" stroke-width="2" />
+  </g>
+
+  <!-- Dining Table 1 (Back Left) -->
+  <g transform="translate(110, 445)">
+    <rect x="28" y="42" width="12" height="72" fill="#2c3535" />
+    <rect x="210" y="42" width="12" height="72" fill="#2c3535" />
+    <rect x="0" y="28" width="250" height="20" rx="6" fill="#b97a49" stroke="#8b552c" stroke-width="2" />
+    <!-- Plates -->
+    <ellipse cx="62" cy="27" rx="20" ry="5" fill="#ffffff" stroke="#d0d7d7" />
+    <ellipse cx="188" cy="27" rx="20" ry="5" fill="#ffffff" stroke="#d0d7d7" />
+    <!-- Chairs -->
+    <rect x="30" y="5" width="46" height="24" rx="5" fill="#246a3b" />
+    <rect x="174" y="5" width="46" height="24" rx="5" fill="#246a3b" />
+  </g>
+
+  <!-- Dining Table 2 (Foreground Center-Left) -->
+  <g transform="translate(215, 555)">
+    <!-- Back chairs -->
+    <rect x="52" y="-34" width="54" height="44" rx="7" fill="#2b3a3a" />
+    <rect x="214" y="-34" width="54" height="44" rx="7" fill="#2b3a3a" />
+    <!-- Table top & legs -->
+    <rect x="35" y="26" width="14" height="106" fill="#242c2c" />
+    <rect x="272" y="26" width="14" height="106" fill="#242c2c" />
+    <polygon points="0,12 320,12 342,36 -22,36" fill="#c78550" stroke="#8f592e" stroke-width="2" />
+    <!-- Clean Thali Plates & Water Glasses -->
+    <ellipse cx="82" cy="22" rx="26" ry="8" fill="#f7f9f9" stroke="#bcc6c6" stroke-width="2" />
+    <circle cx="72" cy="21" r="4" fill="#e08833" />
+    <circle cx="88" cy="21" r="4" fill="#3a8c4e" />
+    <ellipse cx="238" cy="22" rx="26" ry="8" fill="#f7f9f9" stroke="#bcc6c6" stroke-width="2" />
+    <circle cx="228" cy="21" r="4" fill="#e5b94c" />
+    <circle cx="244" cy="21" r="4" fill="#3a8c4e" />
+    <rect x="150" y="-4" width="20" height="26" rx="4" fill="#d9eef2" stroke="#9fc4cc" />
+    <!-- Front chairs -->
+    <rect x="46" y="48" width="60" height="58" rx="8" fill="#374848" />
+    <rect x="54" y="106" width="8" height="36" fill="#242c2c" />
+    <rect x="92" y="106" width="8" height="36" fill="#242c2c" />
+    <rect x="212" y="48" width="60" height="58" rx="8" fill="#374848" />
+    <rect x="220" y="106" width="8" height="36" fill="#242c2c" />
+    <rect x="258" y="106" width="8" height="36" fill="#242c2c" />
+  </g>
+
+  <!-- Potted Indoor Plant -->
+  <g transform="translate(655, 445)">
+    <polygon points="15,65 55,65 48,105 22,105" fill="#d96b27" />
+    <ellipse cx="35" cy="40" rx="28" ry="30" fill="#2e854b" />
+    <ellipse cx="18" cy="48" rx="18" ry="20" fill="#246a3b" />
+    <ellipse cx="52" cy="48" rx="18" ry="20" fill="#3ca05d" />
+  </g>
+</svg>

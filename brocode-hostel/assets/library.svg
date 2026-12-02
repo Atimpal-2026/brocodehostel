@@ -1,0 +1,142 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-label="Brocode Hostel Quiet Library and Study Room">
+  <defs>
+    <linearGradient id="libWall" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f6f2ea" />
+      <stop offset="100%" stop-color="#e9e1d2" />
+    </linearGradient>
+    <linearGradient id="libFloor" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#d8c9b4" />
+      <stop offset="100%" stop-color="#c3b096" />
+    </linearGradient>
+    <radialGradient id="lampGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ffe7aa" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#ffe7aa" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+
+  <!-- Walls and Floor -->
+  <rect width="1200" height="535" fill="url(#libWall)" />
+  <rect y="535" width="1200" height="265" fill="url(#libFloor)" />
+  <line x1="0" y1="535" x2="1200" y2="535" stroke="#b5a288" stroke-width="4" />
+
+  <!-- Tall Wooden Bookshelves Left & Right -->
+  <g transform="translate(65, 95)">
+    <rect width="260" height="440" rx="8" fill="#7c5234" stroke="#5a3820" stroke-width="4" />
+    <!-- Shelf levels -->
+    <rect x="14" y="20" width="232" height="88" fill="#4f331f" />
+    <rect x="14" y="124" width="232" height="88" fill="#4f331f" />
+    <rect x="14" y="228" width="232" height="88" fill="#4f331f" />
+    <rect x="14" y="332" width="232" height="88" fill="#4f331f" />
+    <!-- Books Row 1 -->
+    <rect x="24" y="36" width="18" height="72" fill="#d96b27" />
+    <rect x="44" y="42" width="16" height="66" fill="#246a3b" />
+    <rect x="62" y="32" width="20" height="76" fill="#2c4e6e" />
+    <rect x="84" y="44" width="14" height="64" fill="#e0a943" />
+    <rect x="102" y="38" width="18" height="70" fill="#8b3b3b" />
+    <rect x="128" y="40" width="22" height="68" fill="#3b6e6c" />
+    <rect x="154" y="34" width="16" height="74" fill="#d96b27" />
+    <rect x="174" y="46" width="18" height="62" fill="#246a3b" />
+    <rect x="196" y="36" width="20" height="72" fill="#2c4e6e" />
+    <!-- Books Row 2 -->
+    <rect x="26" y="140" width="20" height="72" fill="#2c4e6e" />
+    <rect x="48" y="148" width="16" height="64" fill="#e0a943" />
+    <rect x="68" y="138" width="18" height="74" fill="#d96b27" />
+    <rect x="92" y="144" width="22" height="68" fill="#246a3b" />
+    <rect x="118" y="140" width="16" height="72" fill="#8b3b3b" />
+    <rect x="142" y="150" width="20" height="62" fill="#3b6e6c" />
+    <rect x="168" y="138" width="18" height="74" fill="#e0a943" />
+    <!-- Books Row 3 -->
+    <rect x="26" y="244" width="18" height="72" fill="#246a3b" />
+    <rect x="48" y="250" width="22" height="66" fill="#d96b27" />
+    <rect x="74" y="242" width="16" height="74" fill="#2c4e6e" />
+    <rect x="96" y="248" width="20" height="68" fill="#3b6e6c" />
+    <rect x="124" y="244" width="18" height="72" fill="#8b3b3b" />
+    <rect x="150" y="252" width="16" height="64" fill="#e0a943" />
+    <rect x="174" y="242" width="22" height="74" fill="#246a3b" />
+  </g>
+
+  <g transform="translate(875, 95)">
+    <rect width="260" height="440" rx="8" fill="#7c5234" stroke="#5a3820" stroke-width="4" />
+    <rect x="14" y="20" width="232" height="88" fill="#4f331f" />
+    <rect x="14" y="124" width="232" height="88" fill="#4f331f" />
+    <rect x="14" y="228" width="232" height="88" fill="#4f331f" />
+    <rect x="14" y="332" width="232" height="88" fill="#4f331f" />
+    <!-- Books Row 1 -->
+    <rect x="24" y="36" width="20" height="72" fill="#2c4e6e" />
+    <rect x="48" y="42" width="16" height="66" fill="#d96b27" />
+    <rect x="68" y="34" width="18" height="74" fill="#246a3b" />
+    <rect x="90" y="44" width="20" height="64" fill="#e0a943" />
+    <rect x="116" y="38" width="16" height="70" fill="#8b3b3b" />
+    <rect x="138" y="40" width="22" height="68" fill="#3b6e6c" />
+    <rect x="166" y="36" width="18" height="72" fill="#d96b27" />
+    <!-- Books Row 2 -->
+    <rect x="26" y="142" width="18" height="70" fill="#e0a943" />
+    <rect x="48" y="138" width="20" height="74" fill="#246a3b" />
+    <rect x="74" y="146" width="16" height="66" fill="#8b3b3b" />
+    <rect x="96" y="140" width="20" height="72" fill="#2c4e6e" />
+    <rect x="122" y="148" width="18" height="64" fill="#d96b27" />
+    <rect x="148" y="138" width="22" height="74" fill="#3b6e6c" />
+  </g>
+
+  <!-- Center Window & Quiet Study Zone Banner -->
+  <g transform="translate(390, 95)">
+    <rect width="420" height="250" rx="12" fill="#dfeee7" stroke="#8b7760" stroke-width="8" />
+    <line x1="210" y1="0" x2="210" y2="250" stroke="#8b7760" stroke-width="5" />
+    <line x1="0" y1="125" x2="420" y2="125" stroke="#8b7760" stroke-width="5" />
+  </g>
+
+  <g transform="translate(445, 365)">
+    <rect width="310" height="64" rx="12" fill="#172121" />
+    <text x="155" y="29" text-anchor="middle" font-family="Plus Jakarta Sans, Arial, sans-serif" font-size="18" font-weight="800" fill="#ffb17a">QUIET STUDY LIBRARY</text>
+    <text x="155" y="49" text-anchor="middle" font-family="DM Sans, Arial, sans-serif" font-size="13" fill="#e3e8e8">24/7 Open • Reading Lamps • High-Speed Wi-Fi</text>
+  </g>
+
+  <!-- Long Communal Study Table -->
+  <g transform="translate(220, 490)">
+    <!-- Lamp Glows -->
+    <circle cx="170" cy="40" r="110" fill="url(#lampGlow)" />
+    <circle cx="590" cy="40" r="110" fill="url(#lampGlow)" />
+
+    <!-- Desk Legs -->
+    <rect x="35" y="65" width="16" height="165" fill="#242c2c" />
+    <rect x="709" y="65" width="16" height="165" fill="#242c2c" />
+
+    <!-- Desk Top -->
+    <polygon points="0,42 760,42 795,74 -35,74" fill="#c68955" stroke="#8c582e" stroke-width="2" />
+
+    <!-- Reading Lamp 1 -->
+    <rect x="145" y="45" width="38" height="8" rx="4" fill="#1c2525" />
+    <path d="M164 45 L164 -8 L190 -16" fill="none" stroke="#1c2525" stroke-width="5" stroke-linecap="round" />
+    <polygon points="178,-22 208,-12 198,6 172,-4" fill="#d96b27" />
+
+    <!-- Reading Lamp 2 -->
+    <rect x="577" y="45" width="38" height="8" rx="4" fill="#1c2525" />
+    <path d="M596 45 L596 -8 L570 -16" fill="none" stroke="#1c2525" stroke-width="5" stroke-linecap="round" />
+    <polygon points="582,-22 552,-12 562,6 588,-4" fill="#d96b27" />
+
+    <!-- Laptop & Books on Table -->
+    <polygon points="245,54 325,54 316,22 254,22" fill="#2d3737" />
+    <polygon points="252,50 318,50 311,26 259,26" fill="#a8d5e5" />
+    <polygon points="235,54 335,54 345,64 225,64" fill="#4f5b5b" />
+
+    <rect x="435" y="46" width="66" height="16" rx="2" fill="#ffffff" stroke="#b9c0c0" />
+    <rect x="442" y="36" width="54" height="10" rx="2" fill="#246a3b" />
+
+    <!-- Ergonomic Study Chairs -->
+    <g transform="translate(80, 92)">
+      <rect x="0" y="0" width="84" height="66" rx="10" fill="#2c3a3a" />
+      <rect x="34" y="66" width="16" height="52" fill="#1b2222" />
+      <rect x="12" y="114" width="60" height="8" rx="4" fill="#1b2222" />
+    </g>
+    <g transform="translate(338, 92)">
+      <rect x="0" y="0" width="84" height="66" rx="10" fill="#2c3a3a" />
+      <rect x="34" y="66" width="16" height="52" fill="#1b2222" />
+      <rect x="12" y="114" width="60" height="8" rx="4" fill="#1b2222" />
+    </g>
+    <g transform="translate(596, 92)">
+      <rect x="0" y="0" width="84" height="66" rx="10" fill="#2c3a3a" />
+      <rect x="34" y="66" width="16" height="52" fill="#1b2222" />
+      <rect x="12" y="114" width="60" height="8" rx="4" fill="#1b2222" />
+    </g>
+  </g>
+</svg>
